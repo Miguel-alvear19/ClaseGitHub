@@ -1,1 +1,2 @@
-alert("kevin monta la polla del tio");
+alert("se borro todo");
+console.log("Jeyson y kevin se aman")
